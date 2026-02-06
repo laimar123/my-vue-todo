@@ -1,5 +1,12 @@
+/* 1. 先进行导入 */
 @import './base.css';
 
+/* 2. 再放置 Tailwind 指令 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. 最后放你自己的其它样式 */
 #app {
   max-width: 1280px;
   margin: 0 auto;
